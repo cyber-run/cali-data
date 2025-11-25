@@ -1,0 +1,14 @@
+{
+    "corner_detection_rate": 0.6551724137931034,
+    "avg_detection_score": 0.3543287497818058,
+    "calibration_error": 0.26480864164103396,
+    "min_reprojection_error": 0.18753098878533914,
+    "max_reprojection_error": 0.38159151953805437,
+    "std_reprojection_error": 0.05499595947921066,
+    "calculated_mean_per_view_error": 0.25903488105807376,
+    "mean_reprojection_error": 0.26480864164103396,
+    "horizontal_fov_degrees": 17.679381595479065,
+    "vertical_fov_degrees": 12.327915488574135,
+    "camera_matrix_determinant": 21434134.198197283,
+    "overall_quality_score": 0.703183780532621
+}
